@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
   eslint: {
     ignoreDuringBuilds: true,
   },
-  // Remove basePath for Vercel
+  trailingSlash: true,
 };
 
 export default nextConfig;
