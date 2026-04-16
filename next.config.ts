@@ -1,9 +1,10 @@
 import type { NextConfig } from "next";
 
-const basePath = process.env.NODE_ENV === "production" ? "/Resume-Nextjs" : "";
+const basePath = process.env.NODE_ENV === "production" ? "/Saji-Portfolio" : "";
 
 const nextConfig: NextConfig = {
-  output: "export",
+  output: "export",  // ← Remove this line for Vercel
+  // output: "export",  // Comment or remove this
   basePath,
   assetPrefix: basePath,
   images: {
